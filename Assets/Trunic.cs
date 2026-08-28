@@ -180,10 +180,10 @@ public class Trunic : MonoBehaviour {
         Module.HandleStrike();
         Log("Incorrect! Strike Issued.");
         ButtonAnimation.Play("Stage Up");
-        foreach(MeshRenderer i in StageLEDS) {
+        /*foreach(MeshRenderer i in StageLEDS) {
             i.material.mainTexture = LEDLights[0];
         }
-        Stage = 1;
+        Stage = 1;*/
         Display.enabled = false;
         yield return new WaitForSeconds(1);
         Start();
